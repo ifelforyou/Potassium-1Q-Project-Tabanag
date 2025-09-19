@@ -1,0 +1,320 @@
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+  color: #2d3e50;
+}
+
+.navbar {
+  background-color: #ffffff;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+
+.logo {
+  color: #2d3e50;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.navitem a {
+  color: #2d3e50;
+  margin-left: 20px;
+  text-decoration: none;
+  font-size: 16px;
+  padding-bottom: 5px;
+  border-bottom: 3px solid transparent;
+}
+
+.navitem a.currentpage {
+  color: #f27c22;
+  font-weight: lighter;
+  text-decoration: underline;
+}
+
+.hero {
+  height: 600px;
+  background-image: url("https://static01.nyt.com/images/2023/05/14/multimedia/14israel-gaza01-gmth/14israel-gaza01-gmth-videoSixteenByNineJumbo1600.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.primarybutton a {
+  background: #f27c22;
+  color: #ffffff;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+  border-radius: 0;
+}
+
+.subdesc {
+  background-color: #f5f5f5;
+  color: #333333;
+  text-align: center;
+  padding: 40px 20px;
+  margin-top: 0;
+  border-top: 4px solid #2d3e50;
+}
+
+.subdesc p {
+  max-width: 800px;
+  margin: 0 auto 20px auto;
+  line-height: 1.8;
+  font-size: 13px;
+}
+
+.subdesc a {
+  color: #f27c22;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.subdesc-quote {
+  font-size: 19.2px;
+  font-weight: bold;
+  margin-top: 20px;
+  color: #2d3e50;
+}
+
+.description {
+  width: 100%;
+  height: 400px;
+  background-image: url('https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/1100/quality/50/format/jpeg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F27%2Ff3%2F8cf1e3b14196bc46a6218d393089%2Ffamine-2225764166.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.the-text {
+  width: 800px;
+  background-color: rgba(255, 255, 255, 0.8);
+  color: #2d3e50;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.sub-header-strip {
+  background-color: #f5f5f5;
+  color: #2d3e50;
+  text-align: center;
+  padding: 20px 0;
+  border-top: 4px solid #2d3e50;
+  border-bottom: 4px solid #2d3e50;
+  margin-bottom: 20px;
+}
+
+.sub-header-strip h2 {
+  font-size: 28.8px;
+  margin: 0;
+  font-weight: bold;
+}
+
+.highlight {
+  color: #f27c22;
+}
+
+.sub-sub {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  background-color: #fafafa;
+  color: #333333;
+  line-height: 1.6;
+}
+
+.sub-images {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.sub-text {
+  flex: 1;
+}
+
+.sub-text img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 2px solid #ddd;
+}
+
+.subimg1,
+.subimg2 {
+  width: 100%;
+  height: 300px;
+  background-size: cover;
+  background-position: center;
+}
+
+.subdesc {
+  background-color: #f5f5f5;
+  color: #333333;
+  text-align: center;
+  padding: 40px 20px;
+  margin: 0;
+  border-top: 4px solid #2d3e50;
+}
+
+.charity {
+  position: relative;
+  background-color: #f5f5f5;
+  color: #333333;
+  text-align: center;
+  padding: 40px 20px;
+  margin-top: 40px;
+  border-top: 4px solid #2d3e50;
+}
+
+.charity p {
+  max-width: 800px;
+  margin: 0 auto 20px auto;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.charity a {
+  color: #f27c22;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.charity-quote {
+  font-size: 19.2px;
+  font-weight: bold;
+  margin-top: 20px;
+  color: #2d3e50;
+}
+
+.reference {
+  margin: 40px 20px 0 20px;
+  font-size: 10px;
+  font-weight: normal;
+  color: #666666;
+  text-align: left;
+  line-height: 1.6;
+}
+
+.reference p {
+  display: inline;
+  margin-right: 10px;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  margin: 0;
+  padding: 20px;
+}
+
+.about {
+  position: relative;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("https://s.abcnews.com/images/International/AP_syria_refugees_03_jef_150709_16x9_992.jpg?w=1200") no-repeat center center/cover;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.aboutcontent {
+  background-color: rgba(255, 255, 255, 0.9); 
+  border-left: 6px solid #f27c22;
+  border-right: 6px solid #f27c22;
+  border-radius: 8px;
+  padding: 30px 40px;
+  max-width: 900px;
+  margin: auto;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.5);
+  color: #2d3e50;
+  text-align: justify;
+}
+
+.aboutcontent h1 {
+  color: #f27c22;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.aboutcontent p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #333;
+}
+
+.about-header-strip {
+  background-color: #f5f5f5;
+  color: #2d3e50;
+  text-align: center;
+  padding: 20px 0;
+  border-top: 4px solid #2d3e50;
+  border-bottom: 4px solid #2d3e50;
+  margin-bottom: 20px;
+}
+
+.about-header-strip h3 {
+  font-size: 28.8px;
+  margin: 0;
+  font-weight: bold;
+}
+
+.schedule-intro {
+  color: #333333;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 16px;
+}
+
+.schedule {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.schedule h2 {
+  color: #2d3e50;
+  margin-bottom: 15px;
+}
+
+.schedule table {
+  margin: auto;
+  border: 10px dotted #f27c22;
+  border-spacing: 10px;
+  background-color: #f5f5f5;
+}
+
+.schedule th,
+.schedule td {
+  border: 5px solid #2d3e50;
+  padding: 10px;
+  color: #2d3e50;
+}
